@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# pytest
+.pytest_cache/
+
+# Test result cache (regenerated on every run)
+reports/.results_cache.json
+
+# Secrets — never commit tokens
+*.token
+.env
